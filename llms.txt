@@ -20,6 +20,7 @@ The site says what Chips is and how to get it. The docs say how to run it, how t
 - [Support · Chips](https://chipschat.ai/support/): Where to get help with Chips: the guides, answers to common questions, and how to reach us.
 - [Privacy policy · Chips](https://chipschat.ai/privacy/): Chips sends no analytics. The hosted relay deletes its logs after seven days and keeps a daily count that names no one, and this site sets no cookies.
 - [About · Chips](https://chipschat.ai/about/): What Chips is, why it exists, who makes it, the latest releases, the licence, and a press kit with the mark and screenshots.
+- [Antigravity in Chips](https://chipschat.ai/antigravity/): Antigravity is Google's coding agent, and its command is agy. Chips connects it through chips-acp, and you make its agents from Chips, each working in a folder of its own. Connect it with one line.
 - [Split the Bill](https://chipschat.ai/case-studies/lead-and-builder/apps/bill-splitter-high/alone/)
 - [Dinner Bill Splitter](https://chipschat.ai/case-studies/lead-and-builder/apps/bill-splitter-high/lead-and-builder/)
 - [Split the Bill](https://chipschat.ai/case-studies/lead-and-builder/apps/bill-splitter-medium/alone/)
@@ -30,6 +31,10 @@ The site says what Chips is and how to get it. The docs say how to run it, how t
 - [Recipe Box](https://chipschat.ai/case-studies/lead-and-builder/apps/recipe-box/lead-and-builder/): A small recipe box: save recipes, scale servings and build a shopping list.
 - [Recipe Box — quantity tests](https://chipschat.ai/case-studies/lead-and-builder/apps/recipe-box/lead-and-builder/tests.html)
 - [Case study: a frontier lead and an open-source builder · Chips](https://chipschat.ai/case-studies/lead-and-builder/): A case study: the same jobs given to Claude Code alone, and to Claude Code leading an OpenCode agent on a free open model, with what each cost and how long it took.
+- [Copilot in Chips](https://chipschat.ai/copilot/): Copilot CLI is GitHub's coding agent. Chips connects it through chips-acp, and you make its agents from Chips, each working in a folder of its own. Connect it with one line.
+- [Cursor in Chips](https://chipschat.ai/cursor/): Cursor's agent runs in a terminal as cursor-agent. Chips connects it through chips-acp, and you make its agents from Chips, each working in a folder of its own. Connect it with one line.
+- [Goose in Chips](https://chipschat.ai/goose/): Goose is an open-source agent that runs on the model provider you pick. Chips connects it through chips-acp, and you make its agents from Chips, each working in a folder of its own. Connect it with one line.
+- [Grok in Chips](https://chipschat.ai/grok/): Grok Build is xAI's coding agent, and its command is grok. Chips connects it through chips-acp, and you make its agents from Chips, each working in a folder of its own. Connect it with one line.
 - [Set up Chips](https://chipschat.ai/setup/): You can start using Chips with no agent yet: get Chips on your computer, install an agent with its maker's own tools, then connect it in Chips.
 
 ## Start here

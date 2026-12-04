@@ -99,12 +99,12 @@ the fake Chips. <em>Live</em> is the connector in use on a real server, in the w
 <tbody>
 <tr>
 <td><strong>ACP bridge</strong> (<code dir="auto">chips-acp</code>)</td>
-<td>Any <a href="https://agentclientprotocol.com">Agent Client Protocol</a> agent over stdio, one kind per harness: Goose, Gemini CLI, OpenCode, and Codex or Claude Code through their adapters. Its Main agent is the one Chips gives every harness, and the rest are made from Chips (the +, Add, Fork), each in a folder of its own. Two cards: Claude Code and Codex, each with its own config (<code dir="auto">~/Chips/.bridges/acp/claude-code.json</code>, <code dir="auto">codex.json</code>; ADR 0283)</td>
+<td>Any <a href="https://agentclientprotocol.com">Agent Client Protocol</a> agent over stdio, one kind per harness: Claude Code and Codex through their adapters, and Cursor, Copilot, Antigravity, Goose and Grok, which speak it themselves (<a href="https://github.com/arjungupta99/chips/blob/main/docs/decisions/0301-five-more-agents-join-through-the-acp-bridge.md">ADR 0301</a>). Its Main agent is the one Chips gives every harness, and the rest are made from Chips (the +, Add, and Fork for Claude Code and Codex), each in a folder of its own. Seven cards, each naming its config (<code dir="auto">~/Chips/.bridges/acp/&lt;id&gt;.json</code>; ADR 0283), which none of them needs written</td>
 <td>✓</td>
 <td>✓</td>
 <td>5 of 6: agents (declared), new spaces, new agents, forks, restarts</td>
 <td>3 of 5: context files, model (declared), context window</td>
-<td>Kit, with a scripted ACP agent, 14 October 2026. Live with Claude Code and Codex through their adapters, 14 October 2026: turns, steps, the gauge, Claude Code’s cost, and an ask from each answered in Chips; then the +, Add, Fork (the copy remembers, the original doesn’t hear the copy), move and delete for each. Each needs its asking mode set (<code dir="auto">default</code>, <code dir="auto">workspace-write</code>)</td>
+<td>Kit, with a scripted ACP agent, 14 October 2026. Live with Claude Code and Codex through their adapters, 14 October 2026: turns, steps, the gauge, Claude Code’s cost, and an ask from each answered in Chips; then the +, Add, Fork (the copy remembers, the original doesn’t hear the copy), move and delete for each. Each needs its asking mode set (<code dir="auto">default</code>, <code dir="auto">workspace-write</code>). Cursor, Copilot, Antigravity, Goose and Grok: the bridge’s own tests, with a scripted ACP agent. Live, 20 November 2026: Copilot CLI 1.0.114, Grok 1.0.89 and Antigravity 1.5.13 each answered a turn and had a file write approved in Chips, with Antigravity’s three modes and Grok’s Auto checked too. 22 November 2026, each card’s line walked in a new Linux VM: Goose 1.60.2 installed from its line, stopped at its model provider, then connected, answered and asked before a command in Approve; Cursor 2026.11.22 installed from its line and stopped at its sign-in. Cursor not yet run signed in</td>
 </tr>
 <tr>
 <td><strong>OpenClaw bridge</strong></td>
@@ -154,12 +154,21 @@ the agent so it connects itself.</p>
 <code dir="auto">CHIPS_JOIN_LINK='&lt;link&gt;' chips connect &lt;id&gt;</code> so the link stays off the command line
 (<a href="/operate/cli/#chips_join_linklink-chips-connect-id">the command</a>), and names its npm package and
 major: <code dir="auto">@chipschat/hermes@1</code>, <code dir="auto">@chipschat/opencode@1</code>,
-<code dir="auto">@chipschat/acp@1</code> (Claude Code and Codex) and <code dir="auto">@chipschat/openclaw@1</code>. <code dir="auto">chips connect</code> fetches the
+<code dir="auto">@chipschat/acp@1</code> (Claude Code, Codex, Cursor, Copilot, Antigravity, Goose and Grok) and <code dir="auto">@chipschat/openclaw@1</code>. <code dir="auto">chips connect</code> fetches the
 newest release of that major, checks it against the registry, and runs it on the Node Chips carries
 (<a href="https://github.com/arjungupta99/chips/blob/main/docs/decisions/0218-a-harness-connects-in-one-step-with-its-bridge-from-npm.md">ADR 0218</a>).
 All four are on npm at major 1 (Apache-2.0), each published from its own repository.</p>
 <p>Once connected, a bridge kept by a computer can keep itself current: <strong>Keep this bridge up to date</strong>
 on the harness’s page (<a href="/operate/cli/"><code dir="auto">chips connect --update</code></a> does it by hand).</p>
+<p>An agent that signs in with a key reads it from the shell <code dir="auto">chips connect</code> runs in, and the bridge
+carries it to the copy kept running: <code dir="auto">CURSOR_API_KEY</code>, <code dir="auto">COPILOT_GITHUB_TOKEN</code>, <code dir="auto">GEMINI_API_KEY</code>,
+<code dir="auto">XAI_API_KEY</code>. With <code dir="auto">GEMINI_API_KEY</code> set, Antigravity runs on that Gemini API key, the way Google
+names for use with nobody at the screen, in place of the Google account <code dir="auto">agy acp --login</code> saved.
+A key offers Gemini’s models only; the account offers Claude and GPT-OSS models too. Antigravity
+keeps the way it was last asked to sign in, so with the key taken away it stays signed out until
+<code dir="auto">~/.gemini/antigravity-cli/cache/acp-auth-state.json</code> is removed. For an agent already connected,
+run <code dir="auto">chips connect &lt;id&gt;</code> again with the key set and no link: it joins as the same harness, with
+its rooms.</p>
 <p>In Chips for Mac, a bridge’s card asks where the harness runs. <strong>On this Mac</strong>, Connect runs the
 card’s line for you and ticks off its four steps, listed under What Connect does: getting the
 bridge, checking the harness, joining Chips, and keeping it running. Where the bridge stops, it says

@@ -293,6 +293,11 @@ Mac it also has the rows that only a Mac can do: <strong>Program</strong> (Run, 
 <strong>Page</strong> (Open page, in Chips) and <strong>Folder</strong> (Open folder, in Finder). The program runs here,
 never inside Chips. A link on its page that needs the program asks first; one that needs Tailscale
 says so, and can bring Tailscale up.</p>
+<p>When the agents list several programs in the run file (an app and its API, say), <strong>Programs</strong> has a
+row for each, with its own Run, Open and Stop, and <strong>Run all</strong> beside the heading. Run on one
+starts what it needs first, and Stop on it stops those too, unless another running program still
+needs them or you ran one of them yourself. The banner over the page names the program that’s off,
+and a link asks for the program on its port.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="about-and-updates">About and updates</h2><a class="sl-anchor-link" href="#about-and-updates"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “About and updates”</span></a></div>
 <p><strong>About</strong> has the version, What’s new, links, the licence and <strong>Updates</strong>. Chips for Mac updates
 itself: it gets a newer release in the background, checks Chips signed it, and puts it in when you

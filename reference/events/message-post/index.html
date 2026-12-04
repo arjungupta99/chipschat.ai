@@ -289,6 +289,12 @@
 <td>The agent wrote this on its own, on its heartbeat, with nobody asking (ADR 0143): the apps mark it so. Only a harness, or one of its agents, sends it; a check with nothing to say posts nothing.</td>
 </tr>
 <tr>
+<td><code dir="auto">notice</code></td>
+<td>no</td>
+<td><code dir="auto">string</code></td>
+<td>The harness’s own code wrote this, and no agent did (ADR 0302): what posted it, in a few words, for example <code dir="auto">Nightly memory pass</code>. The apps draw it as a tag over the bubble, under the harness’s name rather than the agent’s. Only a harness, or one of its agents, sends it. It is for the people: Chips addresses it to nobody, whatever its @s, <code dir="auto">to</code> or reply say, so no agent takes a turn on it, though one at work in the room may overhear it.</td>
+</tr>
+<tr>
 <td><code dir="auto">addressed_to</code></td>
 <td>no</td>
 <td><code dir="auto">string[]</code></td>
