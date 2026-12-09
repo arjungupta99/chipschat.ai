@@ -1,6 +1,11 @@
 {
   "releases": [
     {
+      "version": "1.5.1",
+      "date": "2026-12-08",
+      "line": "Search opens with the keyboard down, so your recent searches show."
+    },
+    {
       "version": "1.5.0",
       "date": "2026-12-03",
       "line": "A space can run several programs, and Copilot, Grok, Antigravity, Cursor and Goose can join Chips.",
