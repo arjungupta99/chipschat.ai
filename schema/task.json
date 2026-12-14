@@ -217,6 +217,17 @@
             "minLength": 1,
             "maxLength": 50000
           },
+          "waveform": {
+            "description": "How loud a voice note is along its length, for the spectrum its bubble draws (ADR 0305): up to 64 levels from 0 to 100, start to end, each against the note's loudest moment. Measured by the server when the note arrived; absent for anything else, and from a Chips before it measured.",
+            "minItems": 1,
+            "maxItems": 64,
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
           "replaces": {
             "description": "The version of the room's file of this name that this one was made from (ADR 0099), from the post's `replaces`. Filled in by Chips; a value the sender writes is replaced.",
             "type": "string",

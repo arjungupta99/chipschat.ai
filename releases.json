@@ -1,6 +1,12 @@
 {
   "releases": [
     {
+      "version": "1.6.0",
+      "date": "2026-12-12",
+      "line": "Hold the message field to record a voice note, and a voice note shows as its sender's bubble.",
+      "dot": true
+    },
+    {
       "version": "1.5.1",
       "date": "2026-12-08",
       "line": "Search opens with the keyboard down, so your recent searches show."

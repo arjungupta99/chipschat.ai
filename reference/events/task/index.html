@@ -289,6 +289,12 @@
 <td>What was said, for a voice note the server transcribed when it arrived (ADR 0054). Machine-heard: the person’s words as best the server could make them out.</td>
 </tr>
 <tr>
+<td><code dir="auto">attachments[].waveform</code></td>
+<td>no</td>
+<td><code dir="auto">number[]</code></td>
+<td>How loud a voice note is along its length, for the spectrum its bubble draws (ADR 0305): up to 64 levels from 0 to 100, start to end, each against the note’s loudest moment. Measured by the server when the note arrived; absent for anything else, and from a Chips before it measured.</td>
+</tr>
+<tr>
 <td><code dir="auto">attachments[].replaces</code></td>
 <td>no</td>
 <td><code dir="auto">string</code></td>
